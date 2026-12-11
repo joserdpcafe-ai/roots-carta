@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roots Mixology Lab · Brochure</title>
+<meta name="description" content="Coctelería, costeo, operación y carta digital para cafés, bares, hoteles y glampings.">
+<meta name="theme-color" content="#0b0b0b">
+<style>*{box-sizing:border-box}
+html,body{margin:0;background:#0b0b0b;color:#e9dfc7;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(11,11,11,.92);backdrop-filter:blur(6px);border-bottom:1px solid #3a2f1c}
+.bar a{color:#e1b46d;text-decoration:none;font-size:15px;padding:8px 12px;border:1px solid #6b5326;border-radius:999px;white-space:nowrap}
+.bar strong{flex:1;font-weight:600;font-size:15px;color:#e9dfc7;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+main{max-width:794px;margin:0 auto;padding:12px 0 40px}
+.pag{position:relative;margin:0 auto 14px;line-height:0}
+.pag img{width:100%;height:auto;display:block}
+.tel{position:absolute;overflow:hidden;border-radius:7%/3.4%;background:#f9f1e3}
+.tel iframe{position:absolute;left:0;top:0;border:0;width:390px;transform-origin:0 0;background:#f9f1e3}
+.abrir{position:absolute;left:0;right:0;bottom:0;height:100%;width:100%;border:0;background:transparent;cursor:pointer;padding:0}
+.abrir span{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);background:#0068c9;color:#fff;font:600 12px/1.2 system-ui,sans-serif;padding:7px 11px;border-radius:999px;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+.wa{position:absolute;display:block;border-radius:10px}
+.wa:focus-visible,.abrir:focus-visible{outline:3px solid #e1b46d;outline-offset:2px}
+.pista{max-width:794px;margin:0 auto 10px;padding:0 14px;color:#b9ab8a;font-size:14px;line-height:1.4;text-align:center}
+.modal{position:fixed;inset:0;z-index:10;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.86);padding:16px}
+.modal.on{display:flex}
+.marco{position:relative;width:min(390px,92vw);height:min(800px,84vh);border:10px solid #1d1d1d;border-radius:34px;overflow:hidden;box-shadow:0 0 0 1px #6b5326,0 20px 60px rgba(0,0,0,.6);background:#f9f1e3}
+.marco iframe{width:100%;height:100%;border:0;display:block}
+.cerrar{position:absolute;top:12px;right:12px;z-index:11;border:0;background:#e1b46d;color:#111;font:700 15px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;cursor:pointer}
+@media (min-width:700px){.abrir{top:auto;right:auto;left:50%;bottom:4%;width:auto;height:auto;transform:translateX(-50%);border-radius:999px}.abrir span{position:static;transform:none;display:block;max-width:none;font-size:14px;padding:9px 14px}}</style>
+</head>
+<body>
+<header class="bar"><a href="../">&larr; Carta</a><strong>Roots Mixology Lab</strong><a href="roots-lab-v4.pdf" download>PDF</a></header>
+<main>
+<section class="pag"><img src="roots-lab-v4/p1-800.webp" srcset="roots-lab-v4/p1-800.webp 800w, roots-lab-v4/p1.webp 1588w" sizes="(min-width:794px) 794px, 100vw" width="794" height="1123" alt="Página 1 del brochure: Portada: Roots Mixology Lab. Su carta, clara. Su margen, a la vista." fetchpriority="high"></section>
+<section class="pag"><img src="roots-lab-v4/p2-800.webp" srcset="roots-lab-v4/p2-800.webp 800w, roots-lab-v4/p2.webp 1588w" sizes="(min-width:794px) 794px, 100vw" width="794" height="1123" alt="Página 2 del brochure: ¿Cuánto le cuesta cada producto?" loading="lazy"></section>
+<section class="pag"><img src="roots-lab-v4/p3-800.webp" srcset="roots-lab-v4/p3-800.webp 800w, roots-lab-v4/p3.webp 1588w" sizes="(min-width:794px) 794px, 100vw" width="794" height="1123" alt="Página 3 del brochure: Una carta que se costea sola. Cómo funciona, en tres pasos" loading="lazy"></section>
+<p class="pista">En la página siguiente, el celular muestra una carta real funcionando: deslícela con el dedo.</p>
+<section class="pag p-tel"><img src="roots-lab-v4/p4-800.webp" srcset="roots-lab-v4/p4-800.webp 800w, roots-lab-v4/p4.webp 1588w" sizes="(min-width:794px) 794px, 100vw" width="794" height="1123" alt="Página 4 del brochure: Su carta, a un escaneo. Pruébela usted mismo en carta.rootslagoscafe.com" loading="lazy"><div class="tel" style="left:54.156%;top:6.768%;width:37.909%;height:54.853%"><iframe src="../" title="La carta de Roots Lagos Café en vivo: deslice para verla" loading="lazy"></iframe><button class="abrir" id="abrirCarta" type="button"><span>Ver la carta en grande</span></button></div></section>
+<section class="pag"><img src="roots-lab-v4/p5-800.webp" srcset="roots-lab-v4/p5-800.webp 800w, roots-lab-v4/p5.webp 1588w" sizes="(min-width:794px) 794px, 100vw" width="794" height="1123" alt="Página 5 del brochure: Diseño de coctelería: cócteles propios, que su equipo sabe repetir" loading="lazy"></section>
+<section class="pag"><img src="roots-lab-v4/p6-800.webp" srcset="roots-lab-v4/p6-800.webp 800w, roots-lab-v4/p6.webp 1588w" sizes="(min-width:794px) 794px, 100vw" width="794" height="1123" alt="Página 6 del brochure: Asesoría de operación: su operación en orden, paso a paso" loading="lazy"></section>
+<section class="pag"><img src="roots-lab-v4/p7-800.webp" srcset="roots-lab-v4/p7-800.webp 800w, roots-lab-v4/p7.webp 1588w" sizes="(min-width:794px) 794px, 100vw" width="794" height="1123" alt="Página 7 del brochure: ¿Es para usted? Si usted…, lo que gana y lo que recibe" loading="lazy"></section>
+<section class="pag"><img src="roots-lab-v4/p8-800.webp" srcset="roots-lab-v4/p8-800.webp 800w, roots-lab-v4/p8.webp 1588w" sizes="(min-width:794px) 794px, 100vw" width="794" height="1123" alt="Página 8 del brochure: Hablemos de su negocio" loading="lazy"><a class="wa" style="left:5.038%;top:52.716%;width:40.302%;height:12.110%" href="https://wa.me/573133854825" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a José Miguel"></a><a class="wa" style="left:5.038%;top:66.785%;width:45.340%;height:12.110%" href="https://wa.me/573135624342" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Sebastián"></a></section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Carta de Roots Lagos Café">
+<button class="cerrar" id="cerrarCarta" type="button">Cerrar &times;</button>
+<div class="marco"><iframe id="cartaGrande" data-src="../" title="La carta de Roots Lagos Café en vivo"></iframe></div>
+</div>
+<script>(function(){
+  var tel=document.querySelector('.tel'), fr=tel&&tel.querySelector('iframe');
+  function ajustar(){ if(!fr) return; var k=tel.clientWidth/390; fr.style.transform='scale('+k+')'; fr.style.height=(tel.clientHeight/k)+'px'; }
+  window.addEventListener('resize',ajustar); ajustar();
+  var m=document.getElementById('modal'), mf=document.getElementById('cartaGrande'), b=document.getElementById('abrirCarta');
+  function abrir(){ if(!mf.getAttribute('src')) mf.setAttribute('src', mf.getAttribute('data-src')); m.classList.add('on'); document.body.style.overflow='hidden'; document.getElementById('cerrarCarta').focus(); }
+  function cerrar(){ m.classList.remove('on'); document.body.style.overflow=''; b.focus(); }
+  b.addEventListener('click',abrir);
+  document.getElementById('cerrarCarta').addEventListener('click',cerrar);
+  m.addEventListener('click',function(e){ if(e.target===m) cerrar(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&m.classList.contains('on')) cerrar(); });
+})();</script>
+</body>
+</html>
