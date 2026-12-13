@@ -1,5 +1,5 @@
 /* Service worker de la carta. Lo genera armar_pwa.py: no se edita a mano. */
-const VERSION = "20261211-61ceb6ae";
+const VERSION = "20261213-brochure5";
 const CACHE = 'carta-' + VERSION;
 const ARCHIVOS = [
   "./",
